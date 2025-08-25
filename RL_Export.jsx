@@ -1,0 +1,2 @@
+#target photoshop
+(function(){ if (app.documents.length===0){ alert('No documents open'); return } var dest = Folder.selectDialog('Choose output folder'); if(!dest) return; var doc = app.activeDocument; var name = doc.name.replace(/\.[^\.]+$/,''); var saveFile = new File(dest.fsName + '/' + name + '.jpg'); var opts = new JPEGSaveOptions(); opts.quality = 10; doc.saveAs(saveFile, opts, true); alert('Saved: ' + saveFile.fsName); })();

@@ -1,0 +1,2 @@
+#target photoshop
+(function(){ if(app.documents.length===0){ alert('Open a template PSD first.'); return } var files = File.openDialog('Select photos to place (multi-select)', 'Images:*.jpg;*.jpeg;*.png', true); if(!files) return; alert('Selected ' + files.length + ' photos.'); })();

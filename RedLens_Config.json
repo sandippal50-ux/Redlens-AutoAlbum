@@ -1,0 +1,29 @@
+{
+  "dpi": 300,
+  "sizes": {
+    "8x12": {
+      "width_in": 8,
+      "height_in": 12
+    },
+    "9x12": {
+      "width_in": 9,
+      "height_in": 12
+    },
+    "12x36": {
+      "width_in": 36,
+      "height_in": 12
+    },
+    "14x40": {
+      "width_in": 40,
+      "height_in": 14
+    }
+  },
+  "assets": {
+    "templates": "",
+    "overlays": "",
+    "clipart": "",
+    "masks": "",
+    "backgrounds": ""
+  },
+  "template_registry": []
+}
